@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorando el Mundo - Mis Viajes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Explorando el Mundo</h1>
+      <p class="subtitle">Compartiendo experiencias de viaje</p>
+    </div>
+  </header>
+
+  <!-- Introducción -->
+  <section class="intro">
+    <div class="container">
+      <h2>Mi Pasión por Viajar</h2>
+      <p>
+        Viajar es más que visitar lugares nuevos; es descubrir culturas, 
+        probar sabores únicos y crear recuerdos inolvidables. Cada destino 
+        cuenta una historia diferente, y cada viaje me enseña algo nuevo 
+        sobre el mundo y sobre mí mismo.
+      </p>
+      <p>
+        Desde las calles románticas de París hasta las playas paradisíacas 
+        de Colombia, cada experiencia ha dejado una huella en mi corazón. 
+        Aquí comparto algunos de mis destinos favoritos y te invito a que 
+        compartas los tuyos.
+      </p>
+    </div>
+  </section>
+
+  <!-- Galería de Destinos -->
+  <section class="galeria">
+    <div class="container">
+      <h2>Destinos Favoritos</h2>
+      <div class="grid-galeria">
+        <div class="destino-card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400" alt="París, Francia">
+          <h3>París, Francia</h3>
+          <p>La ciudad del amor y la luz</p>
+        </div>
+        <div class="destino-card">
+          <img src="https://images.unsplash.com/photo-1568632234157-ce7aecd03d0d?w=400" alt="Cartagena, Colombia">
+          <h3>Cartagena, Colombia</h3>
+          <p>Historia y playas caribeñas</p>
+        </div>
+        <div class="destino-card">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=400" alt="Tokio, Japón">
+          <h3>Tokio, Japón</h3>
+          <p>Tradición y modernidad</p>
+        </div>
+        <div class="destino-card">
+          <img src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=400" alt="Machu Picchu, Perú">
+          <h3>Machu Picchu, Perú</h3>
+          <p>Maravilla del mundo antiguo</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario Interactivo -->
+  <section class="formulario-seccion">
+    <div class="container">
+      <h2>Comparte tu Destino Favorito</h2>
+      <form id="formulario-comentario">
+        <div class="form-group">
+          <label for="nombre">Tu Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+        <div class="form-group">
+          <label for="destino">Destino</label>
+          <input type="text" id="destino" name="destino" placeholder="Ej: Roma, Italia" required>
+        </div>
+        <div class="form-group">
+          <label for="comentario">Tu Experiencia</label>
+          <textarea id="comentario" name="comentario" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn-enviar">Compartir Experiencia</button>
+      </form>
+      <div id="mensaje" class="mensaje"></div>
+    </div>
+  </section>
+
+  <!-- Comentarios -->
+  <section class="comentarios-seccion">
+    <div class="container">
+      <h2>Experiencias Compartidas</h2>
+      <div id="lista-comentarios" class="lista-comentarios">
+        <!-- Los comentarios se cargan dinámicamente aquí -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Explorando el Mundo - Jonathan Alexander Mosquera</p>
+      <p>Proyecto de Desarrollo Web - Uniasturias</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
